@@ -4,7 +4,7 @@
 
 I learn in public. Every project here comes with a written walkthrough and a video on my upcoming site, so you can follow the same path from mobile or backend into AI engineering.
 
-𝕏 **[@chief_danzucker](https://x.com/chief_danzucker)** · 🌐 Website & courses coming soon
+💼 **[LinkedIn](https://www.linkedin.com/in/daniel-ayodeji/)** · 𝕏 **[@chief_danzucker](https://x.com/chief_danzucker)** · 🌐 Website & courses coming soon
 
 ---
 
